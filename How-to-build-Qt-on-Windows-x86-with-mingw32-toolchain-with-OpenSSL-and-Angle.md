@@ -38,3 +38,19 @@ http://download.qt-project.org/development_releases/prebuilt/mingw_32/x32-4.8.0-
 * `..\5.2.1\configure.bat -prefix e:\qt_lib_openssl -platform win32-g++ -opensource -shared -debug-and-release -angle -openssl -nomake examples -nomake tests -no-compile-examples `
 * `mingw32-make`
 * `mingw32-make install`
+
+5) For check correct configure of Qt - see file e:\qt_temp\qtbase\config.summary It should contain:
+Qt Configuration:
+...
+    angle
+    openssl
+...
+OpenSSL support.............yes
+...
+ANGLE...................yes
+
+6) If need Static build of Qt, You have to replace option **-shared** with **-release -static** for configure.bat
+
+7) For increase speed of building, some modules may be skipped (add to options of configure.bat):
+
+`-no-cups -skip qtconnectivity -skip qtwebkit -skip qtxmlpatterns -skip qtquickcontrols -skip qtquick1 -skip qtmultimedia -skip qtscript -skip qtdeclarative -skip qtwinextras -skip qtsensors -skip qttools -skip qtlocation -skip qtactiveqt`
