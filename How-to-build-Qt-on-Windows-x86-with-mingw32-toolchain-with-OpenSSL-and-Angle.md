@@ -50,6 +50,10 @@ OpenSSL support.............yes
 ANGLE...................yes
 
 6) If need Static build of Qt, You have to replace option **-shared** with **-release -static** for configure.bat
+When using static build for creating application, need fix linker options:
+* In file e:\qt_lib_openssl\lib\Qt5Network.prl replace "-lssleay32 -llibeay32 -lcrypt32" with "-lssl -lcrypto -lcrypt32 -lgdi32"
+* In application .pro file add
+`QMAKE_LFLAGS += -static`
 
 7) For increase speed of building, some modules may be skipped (add to options of configure.bat):
 
