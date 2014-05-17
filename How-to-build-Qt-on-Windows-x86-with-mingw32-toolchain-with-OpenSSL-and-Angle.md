@@ -21,7 +21,7 @@ http://download.qt-project.org/development_releases/prebuilt/mingw_32/x32-4.8.0-
 * `export PATH=/e/mingw32/bin:$PATH`
 * `./Configure --prefix=$PWD/dist no-idea no-mdc2 no-rc5 shared mingw`
 * `make depend && make && make install`
-* Copy libeay32.dll and ssleay32.dll from e:\openssl-1.0.1g\dist\bin\ to e:\openssl-1.0.1g\dist\lib\
+* `cp dist/bin/*.dll dist/lib/`
 
 4) Compile Qt - sources are laid in E:\5.2.1\
 * open Windows command line - cmd.exe
