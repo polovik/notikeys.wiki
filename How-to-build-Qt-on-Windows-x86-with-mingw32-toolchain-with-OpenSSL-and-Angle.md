@@ -40,14 +40,14 @@ http://download.qt-project.org/development_releases/prebuilt/mingw_32/x32-4.8.0-
 * `mingw32-make install`
 
 5) For check correct configure of Qt - see file e:\qt_temp\qtbase\config.summary It should contain:
-`Qt Configuration:`
-`...`
-    `angle`
-    `openssl`
-`...`
-`OpenSSL support.............yes`
-`...`
-`ANGLE...................yes`
+* `Qt Configuration:`
+* `...`
+*     `angle`
+*     `openssl`
+* `...`
+* `OpenSSL support.............yes`
+* `...`
+* `ANGLE...................yes`
 
 6) If need Static build of Qt, You have to replace option **-shared -openssl** with **-release -static -openssl-linked** for configure.bat
 When using static build for creating application, need fix linker options:
