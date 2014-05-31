@@ -35,7 +35,7 @@ http://download.qt-project.org/development_releases/prebuilt/mingw_32/x32-4.8.0-
 * `set LIB=%LIB%;e:\openssl-1.0.1g\dist\lib`
 * `mkdir qt_temp`
 * `cd qt_temp`
-* `..\5.2.1\configure.bat -prefix e:\qt_lib_openssl -platform win32-g++ -opensource -shared -debug-and-release -angle -openssl -nomake examples -nomake tests -no-compile-examples `
+* `..\5.2.1\configure.bat -prefix e:\qt_lib_openssl -platform win32-g++ -opensource -shared -debug-and-release -angle -openssl -nomake examples -nomake tests -no-compile-examples -qt-zlib`
 * `mingw32-make`
 * `mingw32-make install`
 
@@ -46,6 +46,8 @@ http://download.qt-project.org/development_releases/prebuilt/mingw_32/x32-4.8.0-
 *     `openssl`
 * `...`
 * `OpenSSL support.............yes`
+* `...`
+* `ZLIB support............qt`
 * `...`
 * `ANGLE...................yes`
 
