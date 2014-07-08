@@ -3,10 +3,10 @@
 * http://qt-project.org/doc/qbs-1.2/index.html
 
 # Install
-1. Download Qt5.3.1 + QBS1.2.2
+1. Download Qt5.3.0 + QBS1.2.2
 2. Unpack qbs-1.2.2.zip in any folder.
 3. Make Windows global system environment variable **QBS ** with value "d:\install\qbs\qbs-1.2.2\bin" Details on [http://www.computerhope.com/issues/ch000549.htm](http://www.computerhope.com/issues/ch000549.htm)
-4. Install Qt5.3.1
+4. Install Qt5.3.0
 5. Enable QBS in QtCreator: Open window "Help/About Modules", check module QbsProjectManager, restart QtCreator
 
 # Configure
