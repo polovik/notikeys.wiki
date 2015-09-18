@@ -1,4 +1,8 @@
 # Linux
+### Install MPLAB X
+* download MPLAB® X IDE v3.10 from http://www.microchip.com/pagehandler/en-us/family/mplabx/
+* download MPLAB® XC8 Compiler v1.35 from http://www.microchip.com/pagehandler/en-us/devtools/mplabxc/home.html
+
 ### Burning firmware
 Install utility for burn firmware to PIC18F2550 with Pickit 2
 
